@@ -81,6 +81,19 @@ export const styles = StyleSheet.create({
       width: '100%',
       flexDirection: 'row',
       justifyContent: 'space-between',
+      
+    },
+
+    footer: {
+      width: '100%',
+      padding: 20,
+      flexDirection: 'row',
+      gap: 22,
+    },
+
+    footerContent: {
+      flex: 1,
+      gap:24,
     },
   });
   export default styles;
